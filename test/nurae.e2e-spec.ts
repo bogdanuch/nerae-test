@@ -3,7 +3,10 @@ import { INestApplication } from '@nestjs/common';
 import * as request from 'supertest';
 import { App } from 'supertest/types';
 import { AppModule } from './../src/app.module';
-import { NURAE_GATEWAY, NuraeGateway } from '../src/nurae/gateway/nurae-gateway';
+import {
+  NURAE_GATEWAY,
+  NuraeGateway,
+} from '../src/nurae/gateway/nurae-gateway';
 import { NURAE_CONFIG } from '../src/nurae/nurae.tokens';
 import { ServerMessage } from '../src/nurae/types/nurae.models';
 import { TestFlowResponse } from '../src/nurae/types/nurae.types';
